@@ -14,7 +14,7 @@
             padding: 20px;
         }
         .container {
-            max-width: 800px;
+            max-width: 700px;
             margin: 0 auto;
             text-align: center;
         }
@@ -24,27 +24,34 @@
             border-radius: 30px;
             margin-bottom: 20px;
         }
-        h1 { font-size: 2.5em; color: #FFD700; margin-bottom: 10px; }
-        .subtitle { font-size: 1.2em; opacity: 0.9; margin-bottom: 30px; }
+        h1 { font-size: 2.2em; color: #FFD700; margin-bottom: 10px; }
+        .subtitle { font-size: 1.1em; opacity: 0.9; margin-bottom: 30px; }
         .features {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
             margin-bottom: 30px;
         }
         .feature {
             background: rgba(255,255,255,0.1);
-            padding: 15px;
+            padding: 15px 8px;
             border-radius: 10px;
+            min-height: 95px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow-wrap: break-word;
         }
-        .feature-icon { font-size: 2em; }
+        .feature-icon { font-size: 1.8em; margin-bottom: 6px; }
+        .feature-name { font-size: 0.95em; line-height: 1.2; }
         .btn {
             display: inline-block;
-            padding: 15px 30px;
-            margin: 10px;
+            padding: 15px 28px;
+            margin: 8px;
             text-decoration: none;
             border-radius: 10px;
-            font-size: 1.1em;
+            font-size: 1.05em;
             font-weight: bold;
             color: white;
         }
@@ -58,6 +65,10 @@
         }
         .stores h3 { margin-bottom: 15px; color: #FFD700; }
         .stores a { color: #4CAF50; }
+        @media (max-width: 480px) {
+            .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .btn { display: block; margin: 10px auto; }
+        }
     </style>
 </head>
 <body>
@@ -65,31 +76,31 @@
         <img src="icon.png" alt="ФінГраБай" class="logo">
         <h1>🐷 ФінГраБай</h1>
         <p class="subtitle">Финансовая грамотность для Беларуси 🇧🇾</p>
-        
+
         <div class="features">
-            <div class="feature"><div class="feature-icon">💰</div><div>Бюджет</div></div>
-            <div class="feature"><div class="feature-icon">🏦</div><div>Банки</div></div>
-            <div class="feature"><div class="feature-icon">📋</div><div>Налоги</div></div>
-            <div class="feature"><div class="feature-icon">🔒</div><div>Безопасность</div></div>
-            <div class="feature"><div class="feature-icon">🐷</div><div>Копилка</div></div>
-            <div class="feature"><div class="feature-icon">📖</div><div>Словарь</div></div>
+            <div class="feature"><div class="feature-icon">💰</div><div class="feature-name">Бюджет</div></div>
+            <div class="feature"><div class="feature-icon">🏦</div><div class="feature-name">Банки</div></div>
+            <div class="feature"><div class="feature-icon">📋</div><div class="feature-name">Налоги</div></div>
+            <div class="feature"><div class="feature-icon">🔒</div><div class="feature-name">Безопасность</div></div>
+            <div class="feature"><div class="feature-icon">🐷</div><div class="feature-name">Копилка</div></div>
+            <div class="feature"><div class="feature-icon">📖</div><div class="feature-name">Словарь</div></div>
         </div>
-        
+
         <h2>⬇️ Скачать</h2>
-        <a href="https://github.com/smolskybogdan-jpg/fingrabai/releases/download/v1.0.1/fingrabai.apk" class="btn btn-android">
-            📱 APK для Android (46 МБ)
+        <a href="https://github.com/smolskybogdan-jpg/fingraby/releases/download/v1.0.1/fingrabai.apk" class="btn btn-android">
+            📱 APK для Android
         </a>
-        <a href="https://github.com/smolskybogdan-jpg/fingrabai/releases/download/v1.0.1/fingrabai.exe" class="btn btn-windows">
-            💻 EXE для Windows (65 МБ)
+        <a href="https://github.com/smolskybogdan-jpg/fingraby/releases/download/v1.0.1/fingrabai.exe" class="btn btn-windows">
+            💻 EXE для Windows
         </a>
-        
+
         <div class="stores">
             <h3>📲 Или из магазинов:</h3>
             <p>✅ <a href="https://play.google.com/apps/test/com.smolsky.fingraby/2" target="_blank">Google Play</a> — Closed Testing</p>
             <p>⏳ Huawei AppGallery — скоро</p>
             <p>⏳ Telegram Mini App — скоро (iOS)</p>
         </div>
-        
+
         <p style="opacity:0.7; margin-top:20px;">Версия 1.0.1 • Декабрь 2026 🇧🇾</p>
     </div>
 </body>
